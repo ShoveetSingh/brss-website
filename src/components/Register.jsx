@@ -1,6 +1,26 @@
 import { Link } from "react-router-dom";
+import { useState } from "react";
+import { useEffect } from "react";
 
 function Register() {
+
+    const api=import.meta.env.API_KEY;
+    // const [states,setStates] = useState([]);
+    // const [parent_state,setParent_state]=useState('');
+    // const [districts,setDistricts]=useState([]);
+    // const [parent_districts, setParent_districts] = useState("");
+    // const [subdist,setSubdist] = useState([]);
+
+
+    // useEffect(()=>{
+    //   async function states(){
+    //     const res = await fetch(`${api}/api/states`);
+    //      const data = await res.json();
+    //     setStates(data.data.state);
+    //   }
+    // states();
+    // },[])
+
   return (
     <div className="min-h-screen bg-slate-50 py-12 px-4 font-sans">
       <div className="max-w-5xl mx-auto bg-white rounded-2xl border border-slate-200 shadow-xl shadow-slate-200/50 overflow-hidden">
@@ -185,14 +205,14 @@ function Register() {
           <div className="mt-9 pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
             <Link
               to="/login"
-              className="text-sm font-medium text-slate-500 hover:text-indigo-600 transition"
+              className="text-sm font-medium text-slate-500 hover:text-orange-600 transition"
             >
               ← Back to Login
             </Link>
 
             <button
               type="submit"
-              className="w-full sm:w-auto px-12 py-3.5 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700 transition shadow-md shadow-indigo-600/20"
+              className="w-full sm:w-auto px-12 py-3.5 bg-orange-600 text-white font-semibold rounded-lg hover:bg-orange-500 transition shadow-md shadow-indigo-600/20"
             >
               Submit Registration
             </button>

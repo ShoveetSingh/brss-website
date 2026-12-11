@@ -68,12 +68,12 @@ function About() {
             to="/"
             className="text-2xl font-extrabold tracking-tight text-slate-800"
           >
-            BRSS<span className="text-indigo-600">.</span>
+            BRSS<span className="text-orange-600">.</span>
           </Link>
 
           <Link
             to="/"
-            className="flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-indigo-600 transition"
+            className="flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-orange-600 transition"
           >
             <ArrowLeft size={16} />
             Back to Home
@@ -84,13 +84,13 @@ function About() {
       <main className="max-w-6xl mx-auto px-6 py-14 lg:py-20">
         {/* Introduction */}
         <section className="text-center max-w-4xl mx-auto mb-20">
-          <span className="inline-block px-4 py-2 rounded-full bg-indigo-50 text-indigo-600 text-sm font-semibold mb-6">
+          <span className="inline-block px-4 py-2 rounded-full bg-indigo-50 text-orange-600 text-sm font-semibold mb-6">
             About Our Organization
           </span>
 
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900 leading-tight">
             Bharat Rashtriya Sevak Sangh
-            <span className="block text-indigo-600 mt-2">(BRSS)</span>
+            <span className="block text-orange-600 mt-2">(BRSS)</span>
           </h1>
 
           <p className="text-lg font-semibold text-slate-600 mt-7">
@@ -110,7 +110,7 @@ function About() {
         {/* Mission */}
         <section className="mb-16">
           <div className="text-center mb-10">
-            <span className="text-sm font-semibold text-indigo-600 uppercase tracking-wider">
+            <span className="text-sm font-semibold text-orange-600 uppercase tracking-wider">
               What Drives Us
             </span>
             <h2 className="text-3xl font-bold text-slate-900 mt-2">
@@ -127,7 +127,7 @@ function About() {
                   key={index}
                   className="flex items-start gap-4 p-6 bg-white rounded-xl border border-slate-200 hover:border-indigo-200 hover:shadow-md transition"
                 >
-                  <div className="shrink-0 w-11 h-11 rounded-lg bg-indigo-50 flex items-center justify-center text-indigo-600">
+                  <div className="shrink-0 w-11 h-11 rounded-lg bg-indigo-50 flex items-center justify-center text-orange-600">
                     <Icon size={21} />
                   </div>
 
@@ -141,7 +141,7 @@ function About() {
         {/* Activities */}
         <section className="mb-16">
           <div className="text-center mb-10">
-            <span className="text-sm font-semibold text-indigo-600 uppercase tracking-wider">
+            <span className="text-sm font-semibold text-orange-600 uppercase tracking-wider">
               What We Do
             </span>
             <h2 className="text-3xl font-bold text-slate-900 mt-2">
@@ -158,7 +158,7 @@ function About() {
                   key={index}
                   className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-md hover:border-indigo-200 transition"
                 >
-                  <div className="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-5">
+                  <div className="w-12 h-12 rounded-xl bg-indigo-50 text-orange-600 flex items-center justify-center mb-5">
                     <Icon size={23} />
                   </div>
 
@@ -172,7 +172,7 @@ function About() {
         </section>
 
         {/* Vision */}
-        <section className="bg-indigo-600 rounded-2xl p-8 md:p-12 text-white mb-14">
+        <section className="bg-orange-700 rounded-2xl p-8 md:p-12 text-white mb-14">
           <div className="flex items-center gap-3 mb-6">
             <Eye size={27} />
             <h2 className="text-3xl font-bold">Our Vision</h2>
@@ -191,7 +191,7 @@ function About() {
 
         {/* Join Us */}
         <section className="text-center bg-white border border-slate-200 rounded-2xl p-8 md:p-12">
-          <div className="w-14 h-14 rounded-full bg-indigo-50 text-indigo-600 flex items-center justify-center mx-auto mb-5">
+          <div className="w-14 h-14 rounded-full bg-indigo-50 text-orange-600 flex items-center justify-center mx-auto mb-5">
             <Target size={27} />
           </div>
 
@@ -204,7 +204,7 @@ function About() {
 
           <Link
             to="/register"
-            className="inline-block mt-7 px-8 py-3.5 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700 transition shadow-lg shadow-indigo-600/20"
+            className="inline-block mt-7 px-8 py-3.5 bg-orange-500 text-white font-semibold rounded-lg hover:bg-indigo-700 transition shadow-lg shadow-indigo-600/20"
           >
             Join BRSS
           </Link>

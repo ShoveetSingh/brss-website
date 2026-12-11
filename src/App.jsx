@@ -7,28 +7,26 @@ function App() {
       <nav className="w-full border-b border-slate-100 bg-white">
         <div className="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
           <div className="text-2xl font-extrabold tracking-tight text-slate-800">
-            BRSS<span className="text-indigo-600">.</span>
+            BRSS<span className="text-orange-600">.</span>
           </div>
 
           <div className="hidden md:flex items-center gap-9 text-sm font-medium text-slate-600">
-            <a href="#home" className="text-indigo-600">
+            <a href="#home" className="text-orange-600">
               Home
             </a>
-            <a href="/gallery" className="hover:text-indigo-600 transition">
+            <a href="/gallery" className="hover:text-orange-600 transition">
               Gallery
             </a>
-            <a href="/aboutus" className="hover:text-indigo-600 transition">
+            <a href="/aboutus" className="hover:text-orange-600 transition">
               About Us
             </a>
-            <a href="/contact" className="hover:text-indigo-600 transition">
+            <a href="/contact" className="hover:text-orange-600 transition">
               Contact Us
             </a>
-            <Link to="/executives" className="hover:text-indigo-600 transition">
+            <Link to="/executives" className="hover:text-orange-600 transition">
               Search-Members
             </Link>
           </div>
-
-         
         </div>
       </nav>
 
@@ -37,13 +35,13 @@ function App() {
         <section className="min-h-[620px] flex flex-col md:flex-row items-center gap-12 py-16">
           {/* Left Content */}
           <div className="flex-1 space-y-7">
-            <span className="inline-flex items-center px-4 py-2 rounded-full bg-indigo-50 text-indigo-700 text-sm font-semibold">
+            <span className="inline-flex items-center px-4 py-2 rounded-full bg-indigo-50 text-orange-600 text-sm font-semibold">
               Welcome to BRSS
             </span>
 
             <h1 className="text-5xl lg:text-6xl font-bold tracking-tight leading-[1.15] text-slate-900">
               Welcome to
-              <span className="block text-indigo-600 mt-2">BRSS</span>
+              <span className="block text-orange-400 mt-2">BRSS</span>
             </h1>
 
             <p className="text-lg text-slate-500 leading-8 max-w-lg">
@@ -54,7 +52,7 @@ function App() {
             <div className="flex flex-wrap gap-4 pt-3">
               <a
                 href="/register"
-                className="px-7 py-3.5 bg-indigo-600 text-white rounded-xl font-semibold hover:bg-indigo-700 transition shadow-lg shadow-indigo-600/20"
+                className="px-7 py-3.5 bg-orange-600 text-white rounded-xl font-semibold hover:bg-orange-500 transition shadow-lg shadow-indigo-600/20"
               >
                 New Membership Registration
               </a>
@@ -63,7 +61,7 @@ function App() {
                 href="/login"
                 className="px-7 py-3.5 border border-slate-200 text-slate-700 rounded-xl font-semibold hover:bg-slate-50 transition"
               >
-                 Login
+                Login
               </a>
             </div>
           </div>

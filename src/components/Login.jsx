@@ -38,7 +38,7 @@ function Login() {
 
           <button
             type="submit"
-            className="w-full py-3 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700 transition shadow-md shadow-indigo-600/20"
+            className="w-full py-3 bg-orange-600 text-white font-semibold rounded-lg hover:bg-orange-500 transition shadow-md shadow-indigo-600/20"
           >
             Login
           </button>
@@ -50,7 +50,7 @@ function Login() {
 
           <Link
             to="/register"
-            className="inline-block w-full py-3 border border-indigo-200 text-indigo-600 font-semibold rounded-lg hover:bg-indigo-50 transition"
+            className="inline-block w-full py-3 border border-indigo-200 text-orange-600 font-semibold rounded-lg hover:bg-indigo-50 transition"
           >
             New Executive Registration
           </Link>
@@ -60,7 +60,7 @@ function Login() {
         <div className="mt-6 text-center">
           <Link
             to="/"
-            className="text-sm text-slate-500 hover:text-indigo-600 transition"
+            className="text-sm text-slate-500 hover:text-orange-600 transition"
           >
             ← Back to Home
           </Link>

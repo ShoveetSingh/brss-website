@@ -41,8 +41,8 @@ function Executives() {
     },
   ];
 
-  const filteredExecutives = executives.filter((executive) =>
-    executive.name.toLowerCase().includes(search.toLowerCase()),
+  const filteredExecutives = executives.filter(
+    (executive) => executive.name.toLowerCase().includes(search.toLowerCase())
   );
 
   return (
@@ -52,7 +52,7 @@ function Executives() {
         <div className="mb-8">
           <Link
             to="/"
-            className="inline-flex items-center gap-2 text-sm text-slate-500 hover:text-indigo-600 transition mb-6"
+            className="inline-flex items-center gap-2 text-sm text-slate-500 hover:text-orange-600 transition mb-6"
           >
             <ArrowLeft size={16} />
             Back to Home
@@ -83,7 +83,7 @@ function Executives() {
               type="text"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder="Enter executive name..."
+              placeholder="Enter executive name"
               className="w-full pl-12 pr-4 py-3 rounded-lg border border-slate-200 outline-none focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10 transition text-sm"
             />
           </div>
@@ -96,7 +96,7 @@ function Executives() {
               Registered Executives
             </h2>
 
-            <span className="text-xs font-semibold px-3 py-1.5 rounded-full bg-indigo-50 text-indigo-600">
+            <span className="text-xs font-semibold px-3 py-1.5 rounded-full bg-indigo-50 text-orange-600">
               {filteredExecutives.length} Records
             </span>
           </div>
@@ -122,7 +122,7 @@ function Executives() {
                     key={executive.id}
                     className="hover:bg-slate-50/70 transition"
                   >
-                    <td className="px-6 py-4 text-sm font-medium text-indigo-600">
+                    <td className="px-6 py-4 text-sm font-medium text-orange-600">
                       {executive.serial}
                     </td>
 
@@ -145,7 +145,7 @@ function Executives() {
                     <td className="px-6 py-4 text-center">
                       <button
                         type="button"
-                        className="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-xs font-semibold text-indigo-600 bg-indigo-50 hover:bg-indigo-100 transition"
+                        className="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-xs font-semibold text-orange-600 bg-indigo-50 hover:bg-indigo-100 transition"
                       >
                         <Eye size={15} />
                         View

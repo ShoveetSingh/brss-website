@@ -11,12 +11,12 @@ function Contact() {
             to="/"
             className="text-2xl font-extrabold tracking-tight text-slate-800"
           >
-            BRSS<span className="text-indigo-600">.</span>
+            BRSS<span className="text-orange-600">.</span>
           </Link>
 
           <Link
             to="/"
-            className="flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-indigo-600 transition"
+            className="flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-orange-600 transition"
           >
             <ArrowLeft size={16} />
             Back to Home
@@ -27,7 +27,7 @@ function Contact() {
       <main className="max-w-6xl mx-auto px-6 py-16">
         {/* Heading */}
         <div className="text-center mb-14">
-          <span className="inline-block px-4 py-2 rounded-full bg-indigo-50 text-indigo-600 text-sm font-semibold mb-5">
+          <span className="inline-block px-4 py-2 rounded-full bg-indigo-50 text-orange-600 text-sm font-semibold mb-5">
             Get In Touch
           </span>
 
@@ -52,7 +52,7 @@ function Contact() {
             <div className="space-y-8">
               {/* Address */}
               <div className="flex gap-5">
-                <div className="shrink-0 w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+                <div className="shrink-0 w-12 h-12 rounded-xl bg-indigo-50 text-orange-600 flex items-center justify-center">
                   <MapPin size={23} />
                 </div>
 
@@ -71,7 +71,7 @@ function Contact() {
 
               {/* Email */}
               <div className="flex gap-5">
-                <div className="shrink-0 w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+                <div className="shrink-0 w-12 h-12 rounded-xl bg-indigo-50 text-orange-600 flex items-center justify-center">
                   <Mail size={23} />
                 </div>
 
@@ -82,7 +82,7 @@ function Contact() {
 
                   <a
                     href="mailto:info@brssindia.org"
-                    className="text-slate-500 hover:text-indigo-600 transition"
+                    className="text-slate-500 hover:text-orange-600 transition"
                   >
                     info@brssindia.org
                   </a>
@@ -91,14 +91,14 @@ function Contact() {
 
               {/* Phone */}
               <div className="flex gap-5">
-                <div className="shrink-0 w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+                <div className="shrink-0 w-12 h-12 rounded-xl bg-indigo-50 text-orange-600 flex items-center justify-center">
                   <Phone size={23} />
                 </div>
 
                 <div>
                   <h3 className="font-semibold text-slate-800 mb-2">Call Us</h3>
 
-                  <p className="text-slate-400">Contact number not provided</p>
+                  <p className="text-slate-400">1013277680</p>
                 </div>
               </div>
             </div>
@@ -107,7 +107,7 @@ function Contact() {
           {/* Submit Message */}
           <div className="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm">
             <div className="flex items-center gap-3 mb-7">
-              <div className="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+              <div className="w-12 h-12 rounded-xl bg-indigo-50 text-orange-600 flex items-center justify-center">
                 <Send size={22} />
               </div>
 
@@ -163,7 +163,7 @@ function Contact() {
 
               <button
                 type="submit"
-                className="w-full py-3.5 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700 transition shadow-md shadow-indigo-600/20"
+                className="w-full py-3.5 bg-orange-600 text-white font-semibold rounded-lg hover:bg-orange-500 transition shadow-md shadow-indigo-600/20"
               >
                 Submit Message
               </button>

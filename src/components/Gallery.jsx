@@ -37,11 +37,11 @@ function Gallery() {
       {/* Navbar */}
       <nav className="bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-          <h1 className="text-2xl font-extrabold text-indigo-700">BRSS</h1>
+          <h1 className="text-2xl font-extrabold text-orange-600">BRSS</h1>
 
           <Link
             to="/"
-            className="flex items-center gap-2 text-slate-600 hover:text-indigo-600 font-medium"
+            className="flex items-center gap-2 text-slate-600 hover:text-orange-600 font-medium"
           >
             <ArrowLeft size={18} />
             Back to Home
@@ -51,7 +51,7 @@ function Gallery() {
 
       {/* Gallery Header */}
       <section className="max-w-7xl mx-auto px-6 pt-14 pb-8">
-        <p className="text-sm font-bold uppercase tracking-widest text-indigo-600 mb-3">
+        <p className="text-sm font-bold uppercase tracking-widest text-orange-600 mb-3">
           Our Moments
         </p>
 
